@@ -1,0 +1,42 @@
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.available {
+  border-left: 5px solid green;
+}
+
+.notAvailable {
+  border-left: 5px solid grey;
+}
+
+.levelBar {
+  background-color: #ddd;
+  height: 10px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.levelFill {
+  background-color: #2878d0;
+  height: 10px;
+  border-radius: 10px;
+}
+
+.card button {
+  background-color: #243b55;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
